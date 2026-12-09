@@ -1,1 +1,46 @@
 # leetcode_in_c
+
+# LeetCode in C
+
+A collection of Data Structures and Algorithms
+problems solved using C.
+
+This repository documents my journey of learning
+problem-solving, algorithmic thinking, and efficient
+implementations in C.
+
+## Language
+- C
+
+## Topics
+
+| Topic | Problems Solved |
+|---|---:|
+| Arrays | 3 |
+| Strings | 0 |
+| Hashing | 0 |
+| Two Pointers | 0 |
+| Binary Search | 0 |
+| Linked Lists | 0 |
+| Stacks | 0 |
+| Queues | 0 |
+| Trees | 0 |
+| Graphs | 0 |
+| Dynamic Programming | 0 |
+
+## Problems Solved
+
+### Arrays
+
+| Problem | LeetCode | Approach | Solution |
+|---|---:|---|---|
+| Running Sum of 1D Array | 1480 | Prefix Sum | [Code](01-arrays/1480-running-sum.c) |
+| Contains Duplicate | 217 | Sorting | [Code](01-arrays/217-contains-duplicate.c) |
+| Two Sum | 1 | Brute Force | [Code](01-arrays/1-two-sum.c) |
+
+## Goals
+
+- Develop strong DSA fundamentals.
+- Learn to analyse time and space complexity.
+- Implement algorithms independently in C.
+- Progress towards efficient interview-level solutions.
