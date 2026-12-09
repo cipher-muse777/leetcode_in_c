@@ -14,7 +14,7 @@ implementations in C.
 
 | Topic | Problems Solved |
 |---|---:|
-| Arrays | 3 |
+| Arrays | 4 |
 | Strings | 0 |
 | Hashing | 0 |
 | Two Pointers | 0 |
