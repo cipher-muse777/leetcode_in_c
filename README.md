@@ -34,7 +34,7 @@ implementations in C.
 
 | Problem | LeetCode | Approach | Solution |
 |---|---:|---|---|
-| Running Sum of 1D Array | 1480 | Prefix Sum | [Code](01-arrays/1480-running-sum.c) |
+| Running Sum of 1D Array | 1480 | Prefix Sum | [Code](01_arrays/1480-running-sum.c) |
 | Contains Duplicate | 217 | Sorting | [Code](01-arrays/217-contains-duplicate.c) |
 | Two Sum | 1 | Brute Force | [Code](01-arrays/1-two-sum.c) |
 
