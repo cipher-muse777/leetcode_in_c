@@ -1,5 +1,3 @@
-# leetcode_in_c
-
 # LeetCode in C
 
 A collection of Data Structures and Algorithms
