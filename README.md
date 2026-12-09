@@ -35,6 +35,7 @@ implementations in C.
 | Running Sum of 1D Array | 1480 | Prefix Sum | [Code](01_arrays/1480-running-sum.c) |
 | Contains Duplicate | 217 | Sorting | [Code](01_arrays/217-contains-duplicate.c) |
 | Two Sum | 1 | Brute Force | [Code](01_arrays/1-two-sum.c) |
+| Remove Duplicates from Sorted Array | Two Pointers (Slow and Fast Pointer) | 26 | [Code](01_arrays/26-remove-duplicates-from-sorted-array.c) |
 
 ## Goals
 
