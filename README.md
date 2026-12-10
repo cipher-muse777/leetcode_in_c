@@ -14,7 +14,7 @@ implementations in C.
 
 | Topic | Problems Solved |
 |---|---:|
-| Arrays | 5 |
+| Arrays | 6 |
 | Strings | 0 |
 | Hashing | 0 |
 | Two Pointers | 0 |
@@ -37,6 +37,7 @@ implementations in C.
 | Two Sum | 1 | Brute Force | [Code](01_arrays/1-two-sum.c) |
 | Remove Duplicates from Sorted Array | 26 | Two Pointers (Slow and Fast Pointer) | [Code](01_arrays/26-remove-duplicates-from-sorted-array.c) |
 | Binary Search | 704 | Binary Search | [Code](01_arrays/704-binry-search.c) |
+| Move Zeroes | 283 | Two Pointers | [Code](01_arrays/283-move-zeroes.c) |
 
 ## Goals
 
