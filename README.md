@@ -14,7 +14,7 @@ implementations in C.
 
 | Topic | Problems Solved |
 |---|---:|
-| Arrays | 7 |
+| Arrays | 8 |
 | Strings | 0 |
 | Hashing | 0 |
 | Two Pointers | 0 |
@@ -38,7 +38,8 @@ implementations in C.
 | Remove Duplicates from Sorted Array | 26 | Two Pointers (Slow and Fast Pointer) | [Code](01_arrays/26-remove-duplicates-from-sorted-array.c) |
 | Binary Search | 704 | Binary Search | [Code](01_arrays/704-binry-search.c) |
 | Move Zeroes | 283 | Two Pointers | [Code](01_arrays/283-move-zeroes.c) |
-| Best Time to Buy and Sell Stock | 121 | Greedy (Single Pass) | [Code](01_arrays/121-best-time-for-stock.c)
+| Best Time to Buy and Sell Stock | 121 | Greedy (Single Pass) | [Code](01_arrays/121-best-time-for-stock.c) |
+| Build Array from Permutation | 1920 | Array Traversal | [Code](01_arrays/1920-build-array-from-perm.c) |
 
 ## Goals
 
